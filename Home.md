@@ -16,7 +16,7 @@ We'll show how to create a Nodejs web app that uses an opensource bootstrap temp
 
 # Author
 
-By [Charles Reitz](https://github.com/creitz), [Grishma Jena](https://github.com/GJena), [Shruti Mahale](https://github.com/smahale18), [Jayakrishna Duvvuri](https://github.com/jayakrishna-duvvuri), and Allie Sanzi
+By [Charles Reitz](https://www.linkedin.com/in/reitzcharles/), [Grishma Jena](https://www.linkedin.com/in/grishmajena/), [Shruti Mahale](https://www.linkedin.com/in/shruti-mahale-a4774635/), [Jayakrishna Duvvuri](https://www.linkedin.com/in/jayakrishnaduvvuri/), and [Allie Sanzi](https://www.linkedin.com/in/allie-sanzi-a5b96495/)
 
 # Code
 
