@@ -1,12 +1,10 @@
 # Short Name
 
-Create a Watson app to give stock information
+Create a web app to give stock information, prices, and sentiment
 
 # Short Description
 
-> (one line)
-
-Learn how to ...
+Learn how to use Watson Discovery and Watson news to get stock information and sentiment, monitor prices, and store trends.
 
 # Offering Type
 
@@ -14,11 +12,11 @@ Cognitive
 
 # Introduction
 
-We'll show how to use X to do Y with Z. Using X, Y, and Z you will be able to ...
+We'll show how to create a Nodejs web app that uses an opensource bootstrap template from Blackrock Digital. The application will use Watson Discovery and Watson News Service to gather information about the company, and display an analysis of positive or negative sentiment. Price information will come from Alph Vanguard, and all info will be stored in a Cloudant NoSQL database to monitor trends.
 
 # Author
 
-By [Name](link)
+By [Charles Reitz](https://github.com/creitz), [Grishma Jena](https://github.com/GJena) and team
 
 # Code
 
