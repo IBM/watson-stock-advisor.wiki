@@ -16,7 +16,7 @@ We'll show how to create a Nodejs web app that uses an opensource bootstrap temp
 
 # Author
 
-By [Charles Reitz](https://github.com/creitz), [Grishma Jena](https://github.com/GJena) and team
+By [Charles Reitz](https://github.com/creitz), [Grishma Jena](https://github.com/GJena), [Shruti Mahale](https://github.com/smahale18), [Jayakrishna Duvvuri](https://github.com/jayakrishna-duvvuri), and Allie Sanzi
 
 # Code
 
@@ -32,32 +32,35 @@ N/A
 
 # Overview
 
-Describe the motivation for why someone should do this code pattern.
-
-In this code pattern we will be using X and Y to do Z.
+In the world of investing, there are many metrics. Things like price, P/E, alpha, price-to-book, Free Cash Flow and many others are available to the public. But there is also the qualitative data that comes from news sources. An investor can make choices about a companies future value based on positive or negative news. For this, we can utilize Watson Discovery and the information in the Watson News Service to keep track of various companies. We'll show how to create a web app that allows the user to choose companies to monitor, view sentiment information and links to news stories, and track prices over time.
 
 When the reader has completed this code pattern, they will understand how to:
 
 * Use the Watson Discovery News service
-* Create a Node JS app
-* Something else...
+* Create a Node JS app for a web interface to stock information
+* Access stock information from free APIs provided by Alpha Vantage
+* Store and retrieve information in a IBM hosted Cloudant NoSQL database
 
 # Flow
 
 ![](https://raw.githubusercontent.com/IBM/watson-stock-advisor/master/images/architecture.png)
 
-1. User brings up the app
-2. The app takes the user's selection and calls Watson Discovery
-3. Watson discovery uses the news service and returns the results from the API server
-4. The UI takes the results from the server, displays them, and reports it back to the user
+1. The user adds and remove stocks they are interested in using the Web UI.
+2. User input is processed and routed to the backend server.
+3. The backend server stores stock information in a Cloudant NoSQL database for easy retrieval.
+4. The backend server uses Watson Discovery to find information about a specific company.
+5. The Watson Discovery Service queries the Watson News Collection for articles related to the company.
+6. The Alpha Vantage APIs are queried to find market price for a given company.
+7. News, sentiment, and stock price are all returned and rendered in the web app to the user.
 
 ## Included components
 
 * [IBM Watson Discovery](https://www.ibm.com/watson/developercloud/discovery.html): A cognitive search and content analytics engine for applications to identify patterns, trends, and actionable insights.
+* [Cloudant NoSQL DB](https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db): A fully managed data layer designed for modern web and mobile applications that leverages a flexible JSON schema.
 
 ## Featured Technologies
 
-* [title](link): description
+* [NodeJS](https://nodejs.org/en/): Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient. Node.js' package ecosystem, npm, is the largest ecosystem of open source libraries in the world.
 
 # Blog
 
@@ -65,4 +68,6 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Links
 
-* [title](link)
+* **Artificial Intelligence Code Patterns**: Enjoyed this Code Pattern? Check out our other [AI Code Patterns](https://developer.ibm.com/code/technologies/artificial-intelligence/).
+* **AI and Data Code Pattern Playlist**: Bookmark our [playlist](https://www.youtube.com/playlist?list=PLzUbsvIyrNfknNewObx5N7uGZ5FKH0Fde) with all of our Code Pattern videos
+* **With Watson**: Want to take your Watson app to the next level? Looking to utilize Watson Brand assets? [Join the With Watson program](https://www.ibm.com/watson/with-watson/) to leverage exclusive brand, marketing, and tech resources to amplify and accelerate your Watson embedded commercial solution.
