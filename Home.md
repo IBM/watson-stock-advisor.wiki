@@ -64,7 +64,16 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Blog
 
-* link or just write it out here
+As part of a new hire training program called Developer JumpStart SLAM, we worked with the Developer Advocacy group to create Watson Stock Advisor. This app makes use of Cloudant DB, Watson Discovery and a 3rd party API (Alpha Vantage) to display stock prices, news articles and sentiment about different companies. Our goal was to provide developers with a reproducible example to jump-start their coding projects. The technology stacks used include Node.js and Angular.
+
+The app has the ability to store a portfolio with select companies which mimics buying and selling stocks. The user can choose to add any NYSE or NASDAQ listed company to the portfolio or delete an existing one within the portfolio. The app also shows interactive graphs for sentiment breakdown and the trend over time along with recent news for the portfolio or for a given company. Alpha Vantage provides the historical prices for the stocks while Watson Discovery retrieves the recent news and sentiments for the companies. 
+
+We’re happy to announce that this app is now available as an IBM Code pattern. You can learn more about the Stock Advisor app and how it’s built, as well as get instructions for deploying the app to IBM Cloud, in the project’s README on GitHub. We can’t wait to see what exciting and innovative applications you create. Happy coding!
+
+Learn more about:
+
+* [Cloudant NoSQL DB] (https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db)
+* [Watson Discovery] (https://www.ibm.com/watson/developercloud/discovery.html)
 
 # Links
 
