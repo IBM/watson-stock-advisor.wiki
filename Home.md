@@ -80,3 +80,6 @@ Learn more about:
 * **Artificial Intelligence Code Patterns**: Enjoyed this Code Pattern? Check out our other [AI Code Patterns](https://developer.ibm.com/code/technologies/artificial-intelligence/).
 * **AI and Data Code Pattern Playlist**: Bookmark our [playlist](https://www.youtube.com/playlist?list=PLzUbsvIyrNfknNewObx5N7uGZ5FKH0Fde) with all of our Code Pattern videos
 * **With Watson**: Want to take your Watson app to the next level? Looking to utilize Watson Brand assets? [Join the With Watson program](https://www.ibm.com/watson/with-watson/) to leverage exclusive brand, marketing, and tech resources to amplify and accelerate your Watson embedded commercial solution.
+* Watson pics stocks on an [ETF](https://www.cnbc.com/2017/06/16/ai-assault-on-stock-market-ibms-watson-is-getting-into-etf-business.html)
+* [Watson Analytics’ Intelligent Application on Financial Markets](https://www.ibm.com/communities/analytics/watson-analytics-blog/watson-analytics-intelligent-application-on-financial-markets/)
+* The Motley Fool [IBM Watson: Everything You Ever Wanted to Know] (https://www.fool.com/investing/2017/08/30/ibm-watson-everything-you-ever-wanted-to-know.aspx)
