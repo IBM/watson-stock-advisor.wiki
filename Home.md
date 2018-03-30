@@ -72,8 +72,8 @@ We’re happy to announce that this app is now available as an IBM Code pattern.
 
 Learn more about:
 
-* [Cloudant NoSQL DB] (https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db)
-* [Watson Discovery] (https://www.ibm.com/watson/developercloud/discovery.html)
+* [Cloudant NoSQL DB](https://console.ng.bluemix.net/catalog/services/cloudant-nosql-db)
+* [Watson Discovery](https://www.ibm.com/watson/developercloud/discovery.html)
 
 # Links
 
