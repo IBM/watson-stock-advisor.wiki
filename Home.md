@@ -43,7 +43,7 @@ When the reader has completed this code pattern, they will understand how to:
 
 # Flow
 
-![](https://raw.githubusercontent.com/IBM/watson-stock-advisor/master/images/architecture.png)
+![](https://raw.githubusercontent.com/IBM/watson-stock-advisor/master/doc/source/images/architecture.png)
 
 1. The user adds and remove stocks they are interested in using the Web UI.
 2. User input is processed and routed to the backend server.
